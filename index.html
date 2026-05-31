@@ -1,0 +1,198 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Juan Agustín Nadalich | Portfolio</title>
+    <meta
+      name="description"
+      content="Portfolio profesional de Juan Agustín Nadalich: software, datos, liderazgo, deporte e ingeniería aplicados a problemas reales."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" aria-label="Navegacion principal">
+      <a class="brand" href="#inicio" aria-label="Volver al inicio">
+        <span class="brand-mark" aria-hidden="true">JAN</span>
+        <span class="brand-line"></span>
+        <span class="brand-copy" data-i18n="brandCopy">Atlas profesional</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Secciones">
+        <a href="#proyectos" data-i18n="navProjects">Proyectos</a>
+        <a href="#trayectoria" data-i18n="navTrajectory">Trayectoria</a>
+        <a href="#principios" data-i18n="navPrinciples">Principios</a>
+        <a href="#contacto" data-i18n="navContact">Contacto</a>
+      </nav>
+
+      <div class="lang-switcher" aria-label="Selector de idioma">
+        <button type="button" class="is-active" data-lang="es">ES</button>
+        <button type="button" data-lang="it">IT</button>
+        <button type="button" data-lang="en">EN</button>
+      </div>
+    </header>
+
+    <main id="inicio">
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="coordinate" aria-label="Ubicación">Pescara, Italia / La Plata, Argentina</p>
+          <h1 id="hero-title">Juan Agustín Nadalich</h1>
+          <p class="hero-lede" data-i18n="heroLede">
+            Soluciones tecnológicas con criterio, responsabilidad y foco en la realidad.
+          </p>
+          <p class="hero-subtitle" data-i18n="heroSubtitle">
+            Software, datos y liderazgo aplicados a problemas concretos.
+          </p>
+          <div class="hero-actions" aria-label="Acciones principales">
+            <a class="button button-primary" href="#proyectos">
+              <span data-i18n="heroPrimary">Ver proyectos</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h13m-5-5 5 5-5 5" />
+              </svg>
+            </a>
+            <a class="button button-secondary" href="#contacto">
+              <span data-i18n="heroSecondary">Hablemos</span>
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path d="M5 12h13m-5-5 5 5-5 5" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-atlas" aria-hidden="true">
+          <img src="assets/atlas-hero.png" alt="" />
+          <div class="facet-rail">
+            <span data-i18n="facetEngineering">Ingeniería</span>
+            <span data-i18n="facetSoftware">Software</span>
+            <span data-i18n="facetData">Datos</span>
+            <span data-i18n="facetSport">Deporte</span>
+            <span data-i18n="facetCommunity">Comunidad</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-ledger" id="proyectos" aria-labelledby="projects-title">
+        <div class="section-index">
+          <span>01.</span>
+          <span data-i18n="projectsIndex">Proyectos / trabajo real</span>
+        </div>
+        <div class="section-main">
+          <div class="section-heading">
+            <h2 id="projects-title" data-i18n="projectsTitle">Proyectos</h2>
+            <p data-i18n="projectsIntro">
+              Un registro de trabajos donde la tecnología ordena información, reduce fricción y ayuda a decidir mejor.
+            </p>
+          </div>
+          <div class="project-ledger" role="table" aria-label="Proyectos destacados">
+            <div class="ledger-head" role="row">
+              <span role="columnheader">#</span>
+              <span role="columnheader" data-i18n="projectColProject">Proyecto</span>
+              <span role="columnheader" data-i18n="projectColProblem">Problema</span>
+              <span role="columnheader" data-i18n="projectColRole">Rol</span>
+              <span role="columnheader" data-i18n="projectColSignal">Señal de valor</span>
+            </div>
+            <div class="ledger-body" id="projectRows"></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-route" id="trayectoria" aria-labelledby="route-title">
+        <div class="section-index">
+          <span>02.</span>
+          <span data-i18n="routeIndex">Trayectoria / intersecciones</span>
+        </div>
+        <div class="section-main">
+          <div class="route-grid">
+            <div class="route-copy">
+              <h2 id="route-title" data-i18n="routeTitle">Un recorrido conectado</h2>
+              <p data-i18n="routeIntro">
+                No son caminos paralelos. Ingeniería, software, deporte, comunidad, migración y fe se conectan en una misma forma de trabajar.
+              </p>
+            </div>
+            <div class="route-map" aria-label="Mapa de trayectoria profesional">
+              <svg viewBox="0 0 960 420" role="img" aria-labelledby="routeMapTitle routeMapDesc">
+                <title id="routeMapTitle">Mapa abstracto del recorrido profesional</title>
+                <desc id="routeMapDesc">
+                  Una línea conecta ingeniería, software, datos, deporte, liderazgo, comunidad, fe y servicio, migración e Italia.
+                </desc>
+                <path class="route-shadow" d="M64 308 C145 220 220 305 292 195 C366 82 445 178 520 202 C595 226 650 92 718 142 C786 192 807 296 896 122" />
+                <path class="route-line" d="M64 308 C145 220 220 305 292 195 C366 82 445 178 520 202 C595 226 650 92 718 142 C786 192 807 296 896 122" />
+                <g id="routeNodes"></g>
+              </svg>
+              <div class="route-labels" id="routeLabels" aria-hidden="true"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-principles" id="principios" aria-labelledby="principles-title">
+        <div class="section-index">
+          <span>03.</span>
+          <span data-i18n="principlesIndex">Principios / forma de trabajo</span>
+        </div>
+        <div class="section-main">
+          <div class="section-heading wide">
+            <h2 id="principles-title" data-i18n="principlesTitle">Lo que guía mi trabajo</h2>
+            <p data-i18n="principlesIntro">
+              Una forma sobria de construir: entender el problema, asumir responsabilidad, servir con lo que se sabe y sostener coherencia.
+            </p>
+          </div>
+          <div class="principles-grid" id="principleCards"></div>
+        </div>
+      </section>
+
+      <section class="section section-about" aria-labelledby="about-title">
+        <div class="section-index">
+          <span>04.</span>
+          <span data-i18n="aboutIndex">Sobre mí / perfil integral</span>
+        </div>
+        <div class="section-main">
+          <div class="about-grid">
+            <h2 id="about-title" data-i18n="aboutTitle">Profesional en profundidad, no exposición personal.</h2>
+            <div class="about-copy">
+              <p data-i18n="aboutTextOne">
+                Mi perfil combina desarrollo de software, análisis de datos, automatización y liderazgo de equipos, con una base previa en ingeniería y una fuerte vinculación con el deporte.
+              </p>
+              <p data-i18n="aboutTextTwo">
+                La familia, la comunidad y la fe forman parte de mi vida y orientan mi forma de asumir responsabilidades: con servicio, respeto por las personas y compromiso con lo que se construye.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-contact" id="contacto" aria-labelledby="contact-title">
+        <div class="section-index">
+          <span>05.</span>
+          <span data-i18n="contactIndex">Contacto / hablemos</span>
+        </div>
+        <div class="section-main">
+          <div class="contact-panel">
+            <h2 id="contact-title" data-i18n="contactTitle">
+              Hablemos si hay un problema real para ordenar, construir o mejorar.
+            </h2>
+            <div class="contact-actions">
+              <a class="button button-primary" href="mailto:agustin.nadalich@gmail.com" aria-label="Enviar email a Agustín">
+                <span data-i18n="contactEmail">Escribirme</span>
+                <svg viewBox="0 0 24 24" aria-hidden="true">
+                  <path d="M5 12h13m-5-5 5 5-5 5" />
+                </svg>
+              </a>
+            </div>
+            <p class="contact-note" data-i18n="contactNote">
+              Contacto directo: agustin.nadalich@gmail.com. Disponible para oportunidades, colaboraciones y proyectos donde haga falta ordenar complejidad.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>© Juan Agustín Nadalich</span>
+      <span data-i18n="footerLine">Atlas profesional / v1 editable</span>
+      <span>Pescara / Argentina</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
